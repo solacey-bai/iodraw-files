@@ -16,7 +16,7 @@
         <mxCell id="4PK_3-HGlK6Knqvo9NKV-4" value="执行数据清洗" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
           <mxGeometry x="90" y="300" width="110" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="4PK_3-HGlK6Knqvo9NKV-5" value="分类查询" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="4PK_3-HGlK6Knqvo9NKV-5" value="分类查询" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
           <mxGeometry x="500" y="150" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="4PK_3-HGlK6Knqvo9NKV-6" value="功能选择" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
@@ -34,10 +34,10 @@
         <mxCell id="4PK_3-HGlK6Knqvo9NKV-10" value="利润TOP10统计" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="500" y="280" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="4PK_3-HGlK6Knqvo9NKV-11" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="4PK_3-HGlK6Knqvo9NKV-11" value="保存Excel文件" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="710" y="460" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="4PK_3-HGlK6Knqvo9NKV-12" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="4PK_3-HGlK6Knqvo9NKV-12" value="生成柱状图+饼图" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="720" y="360" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
