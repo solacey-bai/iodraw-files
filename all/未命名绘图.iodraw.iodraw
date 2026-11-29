@@ -10,16 +10,16 @@
         <mxCell id="4PK_3-HGlK6Knqvo9NKV-2" value="原始数据展示" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
           <mxGeometry x="-40" y="300" width="100" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="4PK_3-HGlK6Knqvo9NKV-3" value="得到消洗后数据集df_clean" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="4PK_3-HGlK6Knqvo9NKV-3" value="得到消洗后数据集df_clean" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
           <mxGeometry x="230" y="295" width="120" height="50" as="geometry" />
         </mxCell>
         <mxCell id="4PK_3-HGlK6Knqvo9NKV-4" value="执行数据清洗" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
           <mxGeometry x="90" y="300" width="110" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="4PK_3-HGlK6Knqvo9NKV-5" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="4PK_3-HGlK6Knqvo9NKV-5" value="分类查询" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="500" y="150" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="4PK_3-HGlK6Knqvo9NKV-6" value="功能选择" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="4PK_3-HGlK6Knqvo9NKV-6" value="功能选择" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
           <mxGeometry x="380" y="280" width="80" height="80" as="geometry" />
         </mxCell>
         <mxCell id="4PK_3-HGlK6Knqvo9NKV-7" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
