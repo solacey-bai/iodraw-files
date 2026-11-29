@@ -11,10 +11,10 @@
           <mxGeometry x="-40" y="300" width="100" height="40" as="geometry" />
         </mxCell>
         <mxCell id="4PK_3-HGlK6Knqvo9NKV-3" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="260" y="300" width="120" height="50" as="geometry" />
+          <mxGeometry x="240" y="295" width="120" height="50" as="geometry" />
         </mxCell>
         <mxCell id="4PK_3-HGlK6Knqvo9NKV-4" value="执行数据清洗" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="110" y="300" width="110" height="40" as="geometry" />
+          <mxGeometry x="90" y="300" width="110" height="40" as="geometry" />
         </mxCell>
         <mxCell id="4PK_3-HGlK6Knqvo9NKV-5" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="827" y="430" width="120" height="60" as="geometry" />
